@@ -2,10 +2,10 @@
 
 ⭐ If you find ReGIC interesting, please consider starring this repository. Thank you!
 
-> [Jaehyeok Kim](https://stevejaehyeok.github.io/) · [Dan Xu](https://www.danxurgb.net/)<sup>†</sup>  
+> [Jaehyeok Kim](https://stevejaehyeok.github.io/) · [Dan Xu](https://www.danxurgb.net/)<sup>\*</sup>  
 >
 > The Hong Kong University of Science and Technology (HKUST)  
-> <sup>†</sup>Corresponding author
+> <sup>\*</sup>Corresponding author
 
 **[🌐 Project Page](https://stevejaehyeok.github.io/ReGIC_page/) · 📄 Paper · 🤗 Hugging Face**
 <!-- Add the ReGIC arXiv and Hugging Face URLs when available. -->

@@ -7,8 +7,8 @@
 > The Hong Kong University of Science and Technology (HKUST)  
 > <sup>\*</sup>Corresponding author
 
-**[🌐 Project Page](https://stevejaehyeok.github.io/ReGIC_page/) · 📄 Paper · 🤗 Hugging Face**
-<!-- Add the ReGIC arXiv and Hugging Face URLs when available. -->
+**[🌐 Project Page](https://stevejaehyeok.github.io/ReGIC_page/) · [📄 Paper](https://arxiv.org/abs/2612.07983) · 🤗 Hugging Face**
+<!-- Add Hugging Face URLs when available. -->
 
 [![ReGIC reconstructs the bench and Library scenes from single images and preserves their object arrangements under simulation. The right panel shows interactive editing in Library.](assets/teaser.webp)](https://stevejaehyeok.github.io/ReGIC_page/)
 

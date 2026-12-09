@@ -7,7 +7,7 @@
 > The Hong Kong University of Science and Technology (HKUST)  
 > <sup>\*</sup>Corresponding author
 
-**[🌐 Project Page](https://stevejaehyeok.github.io/ReGIC_page/) · [📄 Paper](https://arxiv.org/abs/2612.07983) · 🤗 Hugging Face**
+**[🌐 Project Page](https://stevejaehyeok.github.io/ReGIC_page/) · [📄 Paper](https://arxiv.org/abs/2612.07983) · [🤗 Hugging Face](https://huggingface.co/papers/2612.07983)**
 <!-- Add Hugging Face URLs when available. -->
 
 [![ReGIC reconstructs the bench and Library scenes from single images and preserves their object arrangements under simulation. The right panel shows interactive editing in Library.](assets/teaser.webp)](https://stevejaehyeok.github.io/ReGIC_page/)
@@ -43,11 +43,11 @@ The comparison shows reconstructions at initialization (**Step 0**) and after on
 ## BibTeX
 
 ~~~bibtex
-@misc{kim2026regic,
-  title = {{ReGIC}: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction},
-  author = {Kim, Jaehyeok and Xu, Dan},
-  year = {2026},
-  archivePrefix = {arXiv}
+@article{kim2026regic,
+  title   = {{ReGIC}: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction},
+  author  = {Kim, Jaehyeok and Xu, Dan},
+  journal = {arXiv preprint arXiv:2612.07983},
+  year    = {2026},
 }
 ~~~
 
